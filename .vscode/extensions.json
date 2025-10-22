@@ -1,0 +1,21 @@
+{
+    // See http://go.microsoft.com/fwlink/?LinkId=827846
+    // for the documentation about the extensions.json format
+    "recommendations": [
+        "akamud.vscode-theme-onedark",
+        "bceskavich.theme-dracula-at-night",
+        "dracula-theme.theme-dracula",
+        "esbenp.prettier-vscode",
+        "mhutchie.git-graph",
+        "ms-python.python",
+        "ms-vscode.cpptools",
+        "ms-vscode.cpptools-extension-pack",
+        "ms-vscode.cpptools-themes",
+        "platformio.platformio-ide",
+        "serhioromano.vscode-gitflow",
+        "visualstudioexptteam.vscodeintellicode"
+    ],
+    "unwantedRecommendations": [
+        "ms-vscode.cpptools-extension-pack"
+    ]
+}

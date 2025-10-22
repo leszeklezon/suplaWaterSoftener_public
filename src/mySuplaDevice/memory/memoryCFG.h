@@ -1,0 +1,5 @@
+enum MEM_ADRESSES
+{
+    MIN_NOTIF_VALUE,
+    TANK_HEIGT
+};

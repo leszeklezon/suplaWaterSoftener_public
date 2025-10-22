@@ -1,0 +1,20 @@
+{
+    "name": "waterSoftener",
+    "version": "1.0.3",
+    "description": "**water Softener*",
+    "main": "main.cpp",
+    "scripts": {
+        "test": "echo \"Error: no test specified\""
+    },
+    "repository": {
+        "type": "git",
+        "url": ""
+    },
+    "keywords": [],
+    "author": "Leszek Leżoń",
+    "license": "MIT",
+    "homepage": "",
+    "bugs": {
+        "url": ""
+    }
+}

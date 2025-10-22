@@ -1,0 +1,22 @@
+{
+    "files.associations": {
+        "*.ts": "typescript",
+        "*.cpp": "cpp",
+        "array": "cpp",
+        "deque": "cpp",
+        "list": "cpp",
+        "string": "cpp",
+        "unordered_map": "cpp",
+        "vector": "cpp",
+        "initializer_list": "cpp",
+        "string_view": "cpp",
+        "ranges": "cpp",
+        "cmath": "cpp",
+        "random": "cpp",
+        "*.tcc": "cpp",
+        "chrono": "cpp"
+    },
+    "cmake.configureOnOpen": false,
+    "cmake.sourceDirectory": "${workspaceFolder}/.pio/libdeps/sprinklerController/SuplaDevice",
+    "python.formatting.provider": "black"
+}
