@@ -11,9 +11,16 @@ Oparcie się o ekosystem SUPLA
 
   **_WEMOS_**
 
-  - PIN wyjściowy D2 -> GPIO4 -> poprzez rezystor 300 Ohm do diody LED i masy
+  - PIN wyjściowy -> GPIO2 -> D4 -> poprzez rezystor 300 Ohm do diody LED i masy
   - PIN D1 i D2 odpowiednio jako SCL , SDA podpięte do tak opisanych pinów czujnika odległości
   - PIN D6 jako wejście od guzika CONFIG do masy
+
+  **_Czujnik zbliżeniowy VL53L0X podłączenia:_**
+
+  - VCC - 5V 
+  - GND -> do masa
+  - SCL -> D1 mikroprocesora
+  - SDA -> D2 mikroprocesora
 
   **_Czujnik zbliżeniowy VL53L0X podłączenia:_**
 
